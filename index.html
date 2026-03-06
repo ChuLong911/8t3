@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Thiệp 8/3</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Noto+Sans:wght@300;500&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="scene">
+
+<div class="world3d" id="world">
+
+<!-- phong bì -->
+<div class="envelope" id="env" onclick="openCard()">
+💌 Nhấn để mở thiệp
+</div>
+
+<!-- thiệp -->
+<div class="card" id="card">
+
+<h1>Chúc mừng 8/3 🌸</h1>
+
+<div class="photo-frame">
+<img src="img/fl.png">
+</div>
+
+<p>Nhân ngày 8/3 anh muốn gửi đến em những lời yêu thương chân thành nhất.</p>
+
+<p>Chúc em luôn xinh đẹp, hạnh phúc và rạng rỡ.</p>
+
+<p class="love-text">Chúc em một ngày 8/3 thật nhiều niềm vui ❤️</p>
+
+<button onclick="firework()">Nhận lời chúc</button>
+
+</div>
+
+</div>
+
+</div>
+
+<audio id="music" loop preload="auto">
+<source src="music/nnca.MP3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>

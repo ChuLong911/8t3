@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Thiệp 8/3</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Noto+Sans:wght@300;500&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- nền hiệu ứng -->
+<div class="scene">
+
+    <!-- không gian 3D -->
+    <div class="world3d" id="world">
+
+        <!-- phong bì -->
+        <div class="envelope" id="env" onclick="openCard()">
+            💌 Nhấn để mở thiệp
+        </div>
+
+        <!-- thiệp -->
+        <div class="card" id="card">
+
+            <h1>Chúc mừng 8/3 🌸</h1>
+
+            <p>Chúc em luôn xinh đẹp, hạnh phúc và rạng rỡ.</p>
+
+            <p>Anh luôn trân trọng em ❤️</p>
+
+            <button onclick="firework()">Nhận lời chúc</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- nhạc -->
+<audio id="music" loop preload="auto">
+    <!-- nếu dùng nhạc online -->
+    <!--source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg"-->
+
+    <!-- nếu dùng nhạc trong thư mục -->
+    <source src="music/nhac1.mp3" type="audio/mpeg"> 
+</audio>
+
+<!-- script -->
+<script src="script.js"></script>
+
+</body>
+</html>
